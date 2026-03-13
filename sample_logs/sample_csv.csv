@@ -1,0 +1,13 @@
+timestamp,level,source,message
+2025-01-15 08:00:01,INFO,web-server,Server started on port 443
+2025-01-15 08:00:05,INFO,web-server,Request GET /index.html 200 OK
+2025-01-15 08:00:10,WARNING,auth-module,Failed login attempt for user admin from 192.168.1.50
+2025-01-15 08:00:15,ERROR,database,Connection pool exhausted: max 50 connections reached
+2025-01-15 08:00:20,ERROR,payment-api,Stripe webhook verification failed: invalid signature
+2025-01-15 08:00:25,CRITICAL,disk-monitor,Disk /dev/sda1 is 98% full - immediate action required
+2025-01-15 08:00:30,WARNING,cache,Redis memory usage at 90% threshold
+2025-01-15 08:00:35,ERROR,email-service,SMTP connection timeout to smtp.gmail.com:587
+2025-01-15 08:00:40,CRITICAL,security,Brute force attack detected: 200 attempts from 10.0.0.99
+2025-01-15 08:00:45,INFO,scheduler,Backup job completed successfully
+2025-01-15 08:00:50,ERROR,api,Unhandled exception in /api/v2/users: NullPointerException
+2025-01-15 08:00:55,WARNING,load-balancer,Backend server 10.0.0.3 health check failed

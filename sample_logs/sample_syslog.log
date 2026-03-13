@@ -1,0 +1,20 @@
+Jan 15 08:12:01 web-server-01 systemd[1]: Started Session 1452 of user www-data.
+Jan 15 08:12:03 web-server-01 sshd[23456]: Accepted publickey for admin from 192.168.1.100 port 52341
+Jan 15 08:12:15 web-server-01 kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:16:3e:5e:6c:00 SRC=203.0.113.50 DST=10.0.0.5 PROTO=TCP SPT=45678 DPT=22
+Jan 15 08:13:22 web-server-01 kernel: Out of memory: Kill process 8234 (java) score 950 or sacrifice child
+Jan 15 08:13:22 web-server-01 kernel: Killed process 8234 (java) total-vm:4194304kB, anon-rss:3145728kB
+Jan 15 08:14:01 web-server-01 CRON[9012]: (root) CMD (/usr/bin/certbot renew --quiet)
+Jan 15 08:14:30 web-server-01 postfix/smtp[3456]: connect to mail.example.com[93.184.216.34]:25: Connection timed out
+Jan 15 08:14:30 web-server-01 postfix/smtp[3456]: warning: mail delivery failed for user admin@example.com
+Jan 15 08:15:00 web-server-01 sshd[7890]: Failed password for invalid user root from 185.220.101.1 port 43210
+Jan 15 08:15:01 web-server-01 sshd[7890]: Failed password for invalid user root from 185.220.101.1 port 43211
+Jan 15 08:15:02 web-server-01 sshd[7890]: Failed password for invalid user root from 185.220.101.1 port 43212
+Jan 15 08:15:03 web-server-01 sshd[7890]: Failed password for invalid user root from 185.220.101.1 port 43213
+Jan 15 08:15:04 web-server-01 sshd[7890]: Failed password for invalid user root from 185.220.101.1 port 43214
+Jan 15 08:16:00 web-server-01 systemd[1]: mysql.service: Main process exited, code=killed, signal=SEGV
+Jan 15 08:16:00 web-server-01 systemd[1]: mysql.service: Failed with result 'signal'.
+Jan 15 08:16:01 web-server-01 systemd[1]: mysql.service: Scheduled restart job, restart counter is at 3.
+Jan 15 08:17:00 web-server-01 kernel: EXT4-fs error (device sda1): ext4_lookup:1590: inode #131073: comm mysqld: deleted inode referenced
+Jan 15 08:17:30 web-server-01 smartd[1234]: Device: /dev/sda, SMART Health Status: FAILED!
+Jan 15 08:17:30 web-server-01 smartd[1234]: Device: /dev/sda, Temperature 72 Celsius reached critical limit
+Jan 15 08:18:00 web-server-01 nginx[5678]: upstream timed out (110: Connection timed out) while connecting to upstream

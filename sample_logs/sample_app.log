@@ -1,0 +1,21 @@
+2025-01-15 08:00:00,001 - app.main - INFO - Application starting on port 8080
+2025-01-15 08:00:00,150 - app.database - INFO - Database connection pool initialized (max=20)
+2025-01-15 08:00:01,200 - app.cache - INFO - Redis connection established at localhost:6379
+2025-01-15 08:00:05,500 - app.api.users - WARNING - Rate limit approaching for IP 192.168.1.50 (85/100 requests)
+2025-01-15 08:00:10,100 - app.api.auth - ERROR - JWT token validation failed: Token expired for user_id=4521
+2025-01-15 08:00:10,102 - app.api.auth - ERROR - Authentication failed: invalid credentials from IP 10.0.0.15
+2025-01-15 08:00:15,300 - app.database - ERROR - Connection pool exhausted: all 20 connections in use, 15 waiting
+2025-01-15 08:00:15,301 - app.database - CRITICAL - Database query timeout after 30s: SELECT * FROM orders WHERE status='pending' AND created_at > '2025-01-14'
+2025-01-15 08:00:20,000 - app.api.payments - ERROR - Payment gateway timeout: Stripe API did not respond within 10s for order_id=78432
+2025-01-15 08:00:20,001 - app.api.payments - ERROR - Payment processing failed for user_id=1234, amount=150.00 TRY, error=gateway_timeout
+2025-01-15 08:00:25,100 - app.workers - WARNING - Background job queue depth: 1500 (threshold: 1000)
+2025-01-15 08:00:30,200 - app.cache - ERROR - Redis connection lost: ConnectionResetError - Connection reset by peer
+2025-01-15 08:00:30,205 - app.cache - WARNING - Falling back to database queries (cache unavailable)
+2025-01-15 08:00:35,000 - app.api.upload - ERROR - File upload failed: disk quota exceeded on /var/uploads (95% full)
+2025-01-15 08:00:40,100 - app.main - CRITICAL - Unhandled exception in request handler: MemoryError - Cannot allocate 512MB for report generation
+2025-01-15 08:00:40,102 - app.main - CRITICAL - Stack trace: File "/app/services/reports.py", line 245, in generate_report
+2025-01-15 08:00:45,000 - app.api.users - WARNING - Deprecated API endpoint called: GET /api/v1/users (use /api/v2/users)
+2025-01-15 08:00:50,300 - app.security - ERROR - SQL injection attempt detected from IP 203.0.113.100: ' OR 1=1 --
+2025-01-15 08:00:50,301 - app.security - CRITICAL - Possible data breach attempt: 50 failed login attempts from IP 203.0.113.100 in last 60 seconds
+2025-01-15 08:00:55,000 - app.email - WARNING - Email delivery delayed: SMTP server responding slowly (avg 5s per message)
+2025-01-15 08:01:00,100 - app.database - ERROR - Deadlock detected in transaction: orders table locked by process 5678

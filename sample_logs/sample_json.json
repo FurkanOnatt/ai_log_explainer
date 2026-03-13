@@ -1,0 +1,10 @@
+{"timestamp":"2025-01-15T08:00:01Z","level":"info","message":"Application started","service":"api-gateway"}
+{"timestamp":"2025-01-15T08:00:05Z","level":"warning","message":"High memory usage detected: 85% of 16GB","service":"api-gateway"}
+{"timestamp":"2025-01-15T08:00:10Z","level":"error","message":"Database connection refused: ECONNREFUSED 127.0.0.1:5432","service":"user-service"}
+{"timestamp":"2025-01-15T08:00:12Z","level":"error","message":"Failed to process payment: timeout after 30s","service":"payment-service","order_id":45231}
+{"timestamp":"2025-01-15T08:00:15Z","level":"critical","message":"Out of memory: cannot allocate 2GB for cache","service":"cache-service","node":"worker-3"}
+{"timestamp":"2025-01-15T08:00:20Z","level":"info","message":"Health check passed","service":"api-gateway"}
+{"timestamp":"2025-01-15T08:00:25Z","level":"error","message":"SSL certificate expired for domain api.example.com","service":"nginx-proxy"}
+{"timestamp":"2025-01-15T08:00:30Z","level":"warning","message":"Rate limit exceeded for IP 203.0.113.50: 150 req/min","service":"rate-limiter"}
+{"timestamp":"2025-01-15T08:00:35Z","level":"critical","message":"Data corruption detected in orders table: checksum mismatch","service":"database","table":"orders"}
+{"timestamp":"2025-01-15T08:00:40Z","level":"error","message":"Kubernetes pod crash: OOMKilled container=api-worker","service":"k8s-controller","pod":"api-worker-7d8f9"}
